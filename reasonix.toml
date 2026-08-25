@@ -1,0 +1,2 @@
+[permissions]
+allow = ["Bash=Get-Command python -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source; python --version 2>&1; Get-ChildItem \"D:\\Test2\\LORA_BUZZER_LED_pro\\.reasonix\\attachments\\\" | Select-Object Name,Length", "Bash=python -c \"import pypdf; print('pypdf ok')\"", "Bash=python -c \"import pdfplumber; print('pdfplumber ok')\""]

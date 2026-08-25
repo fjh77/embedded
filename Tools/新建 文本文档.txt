@@ -1,0 +1,1 @@
+python D:\Test2\LORA_BUZZER_LED_pro\Tools\lora_debug_host.py
